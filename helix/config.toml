@@ -47,6 +47,7 @@ C-s = ":write"
 C-n = ":new"
 g = { b = "jump_backward" }
 G = "goto_last_line"
+b = { n = ":buffer-next", p = ":buffer-previous" }
 
 [keys.insert]
 C-s = ":write"

@@ -4,8 +4,28 @@
 
 ########## COLORS ##########
 
+GNOME_COLOR() {
+    local accent
+    accent=$(gsettings get org.gnome.desktop.interface accent-color)
+    accent=${accent//\'/}
+
+    case "$accent" in
+        blue)   echo "#62a0ea" ;;
+        teal)   echo "#33c7d8" ;;
+        green)  echo "#57d878" ;;
+        yellow) echo "#f9c440" ;;
+        orange) echo "#ff8533" ;;
+        red)    echo "#ff6677" ;;
+        pink)   echo "#f27dB5" ;;
+        purple) echo "#c38aff" ;;
+        slate)  echo "#a0b4c8" ;;
+        *)      echo "#62a0ea" ;;
+    esac
+}
+
 export TEXT_COLOR="#ffffff"
-export PRIMARY_COLOR="#02c39a"
+export PRIMARY_COLOR=$(GNOME_COLOR)
+#export PRIMARY_COLOR="#02c39a"
 export SECONDARY_COLOR="#ffb703"
 export DISABLED_COLOR="#666666"
 
