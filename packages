@@ -72,7 +72,7 @@ network-manager
 network-manager-gnome
 
 # Software
-epiphany-browser # -- Browser
+firefox-esr # -- Browser
 loupe # -- Image preview
 nautilus # -- Filemanager
 evince # -- File preview
