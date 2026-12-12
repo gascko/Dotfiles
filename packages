@@ -32,6 +32,17 @@ vlc # -- Audio / Video Playback
 adb # -- Android connection
 ufw # -- Firewall
 # sudo -- Not needed because allready installed by root
+# texlive-latex-base
+# texlive-latex-recommended
+# texlive-latex-extra
+# texlive-lang-german
+# texlive-lang-english
+# texlive-fonts-recommended
+# texlive-science
+# texlive-bibtex-extra
+biber
+# latexmk -- when working with latex
+# texlab -- package currently not in apt
 
 # Printing & Scanning
 cups
