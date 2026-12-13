@@ -75,3 +75,7 @@ managed=true
 ```
 fprintd-enroll
 ```
+
+## Keychron Launcher not working
+
+> [Quick Fix](https://github.com/evanmiller2112/keychron-linux)
