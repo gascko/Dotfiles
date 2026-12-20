@@ -83,7 +83,7 @@ network-manager
 network-manager-gnome
 
 # Software
-firefox-esr # -- Browser
+chromium # -- Browser
 loupe # -- Image preview
 nautilus # -- Filemanager
 evince # -- File preview
