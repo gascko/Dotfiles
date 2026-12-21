@@ -8,7 +8,6 @@ fonts-jetbrains-mono
 unzip
 curl
 fzf
-btop
 
 # Git
 gh
