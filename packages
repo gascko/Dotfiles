@@ -1,0 +1,98 @@
+# Shell & Terminal
+zsh
+tmux
+alacritty
+fonts-jetbrains-mono
+
+# CLI-Tools
+unzip
+curl
+fzf
+
+# Git
+gh
+meld # -- Graphical git diff and merge tool
+git
+
+# Development
+hx
+build-essential
+valgrind
+gdb
+cmake
+clangd
+
+# Multimedia
+ffmpeg # -- Audio / Video Manipulation
+imagemagick # -- Image manipulation
+vlc # -- Audio / Video Playback
+
+# Other
+adb # -- Android connection
+ufw # -- Firewall
+# sudo -- Not needed because allready installed by root
+# texlive-latex-base
+# texlive-latex-recommended
+# texlive-latex-extra
+# texlive-lang-german
+# texlive-lang-english
+# texlive-fonts-recommended
+# texlive-science
+# texlive-bibtex-extra
+# biber
+# latexmk -- when working with latex
+# texlab -- package currently not in apt
+
+# Printing & Scanning
+cups
+libsane1
+simple-scan
+printer-driver-all
+system-config-printer
+system-config-printer-udev
+
+# Filesystem
+exfatprogs # -- Creating and managing exFAT filesystems
+gnome-disk-utility
+
+# Gnome
+gnome-shell
+gnome-session
+gnome-settings-daemon
+gdm3
+gnome-control-center
+adwaita-icon-theme
+fonts-cantarell
+gsettings-desktop-schemas
+gnome-menus
+glib-networking
+gvfs-backends # -- Virtual filesystem backend, convinient for Nautilus
+gvfs-fuse # -- Fuse Bridge for virtual filesystem backend, convinient for Nautilus
+pipewire-audio # -- Sound
+libcanberra-pulse # -- Sound
+libatk-adaptor # -- Accessibility
+libglib2.0-bin
+libpam-gnome-keyring
+gnome-keyring
+wl-clipboard
+fwupd # -- Firmware Update Service
+
+# Network
+network-manager
+network-manager-gnome
+
+# Software
+chromium # -- Browser
+loupe # -- Image preview
+nautilus # -- Filemanager
+evince # -- File preview
+gnome-calculator # -- Calculator
+gnome-snapshot # -- Camera
+
+# Bluetooth
+gnome-bluetooth-sendto
+bluez
+
+# Fingerprint
+fprintd
+libpam-fprintd
